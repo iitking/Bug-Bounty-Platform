@@ -144,18 +144,6 @@ Visit **`http://localhost:8420`** once the containers are healthy.
 
 ---
 
-## 📚 Learn Modules
-
-| Module | Topic |
-|---|---|
-| [00 - Overview](learn/00-OVERVIEW.md) | Prerequisites and quick start |
-| [01 - Concepts](learn/01-CONCEPTS.md) | Security theory and real-world breaches |
-| [02 - Architecture](learn/02-ARCHITECTURE.md) | System design and data flow |
-| [03 - Implementation](learn/03-IMPLEMENTATION.md) | Code walkthrough |
-| [04 - Challenges](learn/04-CHALLENGES.md) | Extension ideas and exercises |
-
----
-
 ## 👨‍💻 Author
 
 <div align="center">
